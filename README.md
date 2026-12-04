@@ -220,6 +220,8 @@ I'm always interested in discovering new technologies, sharing ideas and connect
 
 Whether you want to discuss a project, collaborate or simply talk about technology, feel free to reach out!
 
+<br/><br/>
+
 <div align="center">
 
 <a href="https://nathanan07.github.io/"> <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" /> </a>
@@ -227,10 +229,6 @@ Whether you want to discuss a project, collaborate or simply talk about technolo
 <a href="mailto:nsongcharoenkul@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /> </a>
 
 <a href="https://github.com/Nathanan07"> <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" /> </a>
-
-<br/><br/>
-
-📧 nsongcharoenkul@gmail.com
 
 <br/>
 
