@@ -1,20 +1,19 @@
-\<!-- ======================================================= -->
+<div align="center">
 
-\<!--                 NATHANAN07 - GITHUB PROFILE              -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=220&section=header&text=Nathanan%20Songcharoenkul&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20IT%20Student&descAlignY=58&descSize=17" width="100%" />
 
-\<!-- ======================================================= -->
+<a href="https://nathanan07.github.io/">
+<img src="https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-0F172A?style=for-the-badge&logoColor=white" />
+</a>
+<a href="mailto:nsongcharoenkul@gmail.com">
+<img src="https://img.shields.io/badge/CONTACT_ME-2563EB?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-\<div align="center">
+<br/><br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=220&section=header&text=Nathanan%20Songcharoenkul&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20IT%20Student&descAlignY=58&descSize=17](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:06B6D4\&height=220\&section=header\&text=Nathanan%20Songcharoenkul\&fontSize=38\&fontColor=ffffff\&fontAlignY=38\&desc=Full%20Stack%20Developer%20%7C%20IT%20Student\&descAlignY=58\&descSize=17)" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+in+Progress;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions;Always+Learning%2C+Always+Building" alt="Typing SVG" />
 
-\<a href="[https://nathanan07.github.io/](https://nathanan07.github.io/)">   \<img src="[https://img.shields.io/badge/🌐\_VISIT_MY_PORTFOLIO-0F172A?style=for-the-badge&logoColor=white](https://img.shields.io/badge/🌐_VISIT_MY_PORTFOLIO-0F172A?style=for-the-badge\&logoColor=white)" /> \</a> \<a href="mailto\:nsongcharoenkul\@gmail.com">   \<img src="[https://img.shields.io/badge/CONTACT_ME-2563EB?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/CONTACT_ME-2563EB?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
-
-\<br/>
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full+Stack+Developer+in+Progress;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions;Always+Learning%2C+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=600\&lines=Full+Stack+Developer+in+Progress;Building+Modern+Web+Applications;Turning+Ideas+Into+Digital+Solutions;Always+Learning%2C+Always+Building)" alt="Typing SVG" />
-
-\</div>
+</div>
 
 ---
 
@@ -44,25 +43,25 @@ For me, programming is more than writing code: it's about solving problems, lear
 ### 💻 Programming Languages
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,kotlin" />
+<img src="https://skillicons.dev/icons?i=html,css,js,php,python,kotlin" />
 </p>
 
 ### ⚙️ Backend & Database
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=php,mysql,sqlite" />
+<img src="https://skillicons.dev/icons?i=php,mysql,sqlite" />
 </p>
 
 ### 🎨 Frontend Development
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js" />
+<img src="https://skillicons.dev/icons?i=html,css,js" />
 </p>
 
 ### 🖥️ Systems & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=linux,git,github,vscode" />
 </p>
 
 ### 📚 Additional Knowledge
@@ -161,23 +160,24 @@ An interactive checkers game developed to practice JavaScript programming and lo
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Nathanan07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Nathanan07\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true\&rank_icon=github)" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Nathanan07&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github" />
 
-\<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Nathanan07&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Nathanan07\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nathanan07&layout=compact&theme=tokyonight&hide_border=true" />
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://streak-stats.demolab.com?user=Nathanan07&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Nathanan07\&theme=tokyonight\&hide_border=true)" />
+<img src="https://streak-stats.demolab.com?user=Nathanan07&theme=tokyonight&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
 ## 🎓 Education & Background
 
 **BTS SIO – SLAM (2025–2027)**
+
 Lycée Léonard de Vinci, France.
 
 Specialization in software development, application design, programming and databases.
@@ -188,44 +188,44 @@ Specialization in software development, application design, programming and data
 
 ## 🌱 Beyond Coding
 
-I believe that becoming a good developer means never stopping learning.
+I believe that becoming a good developer
 
 Besides software development, I'm interested in:
 
-- Artificial Intelligence 🤖
-- Cybersecurity 🔐
-- Cloud Computing ☁️
-- Computer Networks 🌐
-- New technologies 🚀
+Artificial Intelligence 🤖
+
+Cybersecurity 🔐
+
+Cloud Computing ☁️
+
+Computer Networks 🌐
+
+New technologies 🚀
 
 My goal is to keep improving my technical skills, work on challenging projects and eventually build a strong career in software engineering.
 
----
-
-## 🤝 Let's Connect!
+🤝 Let's Connect!
 
 I'm always interested in discovering new technologies, sharing ideas and connecting with other developers.
 
 Whether you want to discuss a project, collaborate or simply talk about technology, feel free to reach out!
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://nathanan07.github.io/](https://nathanan07.github.io/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" /> \</a>
+<a href="https://nathanan07.github.io/"> <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" /> </a>
 
-\<a href="mailto\:nsongcharoenkul\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" /> \</a>
+<a href="mailto:nsongcharoenkul@gmail.com"> <img src="https://img.shields.io/badge/Email-Contact%20Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /> </a>
 
-\<a href="[https://github.com/Nathanan07](https://github.com/Nathanan07)">
-\<img src="[https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-\</a>
+<a href="https://github.com/Nathanan07"> <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github&logoColor=white" /> </a>
 
-\<br/>\<br/>
+<br/><br/>
 
-**📧 [nsongcharoenkul@gmail.com](mailto\:nsongcharoenkul@gmail.com)**
+📧 nsongcharoenkul@gmail.com
 
-\<br/>
+<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1D4ED8,100:06B6D4\&height=120\&section=footer)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:06B6D4&height=120&section=footer" width="100%" />
 
-*Building today. Improving tomorrow. 🚀*
+Building today. Improving tomorrow. 🚀
 
-\</div>
+</div>
