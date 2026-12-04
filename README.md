@@ -43,19 +43,27 @@ For me, programming is more than writing code: it's about solving problems, lear
 
 ### 💻 Programming Languages
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js,php,python,kotlin](https://skillicons.dev/icons?i=html,css,js,php,python,kotlin)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,python,kotlin" />
+</p>
 
 ### ⚙️ Backend & Database
 
-\<p> \<img src="[https://skillicons.dev/icons?i=php,mysql,sqlite](https://skillicons.dev/icons?i=php,mysql,sqlite)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=php,mysql,sqlite" />
+</p>
 
 ### 🎨 Frontend Development
 
-\<p> \<img src="[https://skillicons.dev/icons?i=html,css,js](https://skillicons.dev/icons?i=html,css,js)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js" />
+</p>
 
 ### 🖥️ Systems & Tools
 
-\<p> \<img src="[https://skillicons.dev/icons?i=linux,git,github,vscode](https://skillicons.dev/icons?i=linux,git,github,vscode)" /> \</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,git,github,vscode" />
+</p>
 
 ### 📚 Additional Knowledge
 
