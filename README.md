@@ -142,11 +142,21 @@ Focused on frontend development, website structure and user interface design.
 
 ---
 
-### 🎥 Streaming Website
+### 🤖 Chatbot AI
 
-**Frontend Development · Web Technologies**
+**Artificial Intelligence · Chatbot Development · Web Development**
 
-A personal project focused on building a streaming-style website using frontend frameworks.
+A chatbot project focused on conversational interactions and exploring how artificial intelligence can be integrated into web applications.
+
+This project allowed me to explore chatbot development, user interactions and the implementation of intelligent conversational features.
+
+Features include:
+- Interactive conversational interface.
+- User-friendly chat experience.
+- Message handling and conversation flow.
+- Exploration of AI-powered interactions.
+
+🔗 [Explore the repository](https://github.com/Nathanan07)
 
 ---
 
